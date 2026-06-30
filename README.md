@@ -99,12 +99,3 @@ Designed as a modern single-page web application (SPA) with a Node.js/Express ba
 
 ---
 
-## 🧪 Testing
-
-The repository includes integration tests validating the database migrations, read/write helper operations, and the Wikipedia retrieval crawler.
-
-To run the automated tests:
-```bash
-npm test
-```
-The test suite utilizes Node's native runner and finishes in under 3 seconds.
